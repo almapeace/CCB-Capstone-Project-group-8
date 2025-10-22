@@ -4,7 +4,7 @@
     --black: #000000;
     --yellow: #FBBF24;
     --grey: #ebebec;
-    --milk: #777676;
+    --milk: #707070;
 }
 
 @font-face {
@@ -117,7 +117,7 @@ main{
 } 
 
 .card{
-    width: 250px;
+    width: 270px;
     min-height: 100%;
     background-color: var(--white);
     color: var(--milk);
@@ -126,7 +126,7 @@ main{
 
 .card>img{
     height: 150px;
-    width: 250px;
+    width: 270px;
     border-radius: 20px 20px 0px 0;
 }
 
@@ -137,13 +137,13 @@ main{
 }
 
 .sub-text{
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
     margin-bottom: 8px;
 }
 
 .p-text{
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .progress{
@@ -176,7 +176,7 @@ main{
 }
 
 .percent{
-    font-size: 10px;
+    font-size: 12px;
     margin-top: 5px;
 }
 
@@ -193,7 +193,7 @@ main{
     background-color: var(--blue);
     font-size: 10px;
     border: none;
-    padding: 5px;
+    padding: 8px;
     border-radius: 5px;
 }
 
@@ -203,7 +203,7 @@ main{
     align-items: center;
     justify-content: center;
     margin: 20px 50px 40px;
-    padding: 50px;
+    padding: 60px 50px 80px;
 }
 
 .wrapper{
@@ -216,7 +216,6 @@ main{
 
  .sub-heading{
     text-align: center;
-    margin-bottom: 30px;
 }
 
 .sub-heading>h1{
@@ -227,7 +226,7 @@ main{
 }
 
 .sub-heading>p{
-    font-size: 12px;
+    font-size: 15px;
     margin-bottom: 15px;
     color: var(--milk);
 }
@@ -266,12 +265,12 @@ main{
 
 .icon>img{
     width: 50px;
-    /* height: auto; */
+    height: auto;
 }
 
 .sub-wrap-text>p{
     text-align: center;
-    font-size: 11px;
+    font-size: 15px;
     color: var(--milk);
 }
 
